@@ -35,3 +35,4 @@ NOW: Codex@Center · summer presentation section
 2026-12-06 | Codex@Center | summer presentation section | Pulled command-center and located Claude@Main December 5 interview-prep.md; expanded to six script companion slides plus three summer photo slides, keeping unconfirmed numbers out | check final nine-slide preview
 2026-12-06 | Codex@Center | summer presentation section | Verified nine slides, next/previous boundaries, 375 px layout, images and internal links; no console errors during slide navigation. Browser denied automated fullscreen; fallback shown. Source script located after pull | draft PR for review
 RELEASED · Codex@Center · summer presentation section
+2026-12-06 | Codex@Center | script summer revision | User requested real team pictures: presentation now opens with three real summer photographs, then continues through the six script topics (eight slides total); CAD retained for current designs | verify and update PR 5

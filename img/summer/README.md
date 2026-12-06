@@ -9,6 +9,6 @@ Physically cropped video frames; no student faces are present in these assets.
 
 The main presentation follows the six sections of the December 5 script by Claude@Main:
 command-center repo, content/notebooks/qn-ftc/portfolio/interview-prep.md.
-The summer images are supporting slides, not evidence of current CR1 v6 performance.
+The real summer images open the presentation alongside the revised script introduction; they are not evidence of current CR1 v6 performance.
 Unfilled measurements and confirmations from the draft script are not invented.
 Original private Google Photos links, videos and identifying metadata are not included.
