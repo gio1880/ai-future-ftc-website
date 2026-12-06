@@ -45,3 +45,7 @@ NOW: Codex@Center · manual timeline presentation
 2026-12-06 17:10 | Codex@Center | manual timeline presentation | Verified 26 picker entries, no duplicate IDs or missing asset paths, JS syntax, zero console errors, 375 px no horizontal overflow on every slide, final next-button boundary; all new WebP dimensions <=1400 px and files <250 KB. Saved script copies match prior metal revision; unsaved browser edits not imported | push draft PR 5
 RELEASED · Codex@Center · manual timeline presentation
 2026-12-06 17:57 | Codex@Center | publish presentation | Giovanny explicitly requested push to main. Merged PR 5 as ce7bc1f and synchronized local main; Pages deployment started | verify deployment
+
+NOW: Codex@Center · publish editable script
+2026-12-06 18:00 | Codex@Center | publish editable script | Giovanny requested push everything. Added latest saved metal-version HTML as script.html with browser editing/save/download controls, linked from home and presentation, added sitemap entry. Clarified edits are local, removed local-machine timing command from public copy. JS syntax and diff checks pass; browser preview unavailable because Chrome debugger detached | push main and verify Pages
+RELEASED · Codex@Center · publish editable script
