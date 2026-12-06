@@ -29,3 +29,18 @@ RELEASED
 RELEASED
 2026-11-24 09:15 · Claude@Main · competitive redesign + sponsors · Giovanny asked to merge: PR #4 merged (adb212e), Pages built, all 7 pages live (200), no console errors · -
 2026-11-24 · Claude@Main · social links · DECISION: Giovanny - all FTC social handles are AI Future FTC; Follow the build now links @aifutureftc on Instagram, TikTok, YouTube · -
+
+NOW: Codex@Center · summer presentation section
+2026-12-06 | Codex@Center | summer presentation section | Added draft homepage gallery and three-slide presentation using physically cropped robot-only summer captures; script still requested | validate preview before publishing
+2026-12-06 | Codex@Center | summer presentation section | Pulled command-center and located Claude@Main December 5 interview-prep.md; expanded to six script companion slides plus three summer photo slides, keeping unconfirmed numbers out | check final nine-slide preview
+2026-12-06 | Codex@Center | summer presentation section | Verified nine slides, next/previous boundaries, 375 px layout, images and internal links; no console errors during slide navigation. Browser denied automated fullscreen; fallback shown. Source script located after pull | draft PR for review
+RELEASED · Codex@Center · summer presentation section
+2026-12-06 | Codex@Center | script summer revision | User requested real team pictures: presentation now opens with three real summer photographs, then continues through the six script topics (eight slides total); CAD retained for current designs | verify and update PR 5
+NOW: Codex@Center · detailed photo presentation
+2026-12-06 | Codex@Center | detailed photo presentation | Expanded eight slides to sixteen with six additional face-free team photos, timeline, ball-path/control/jam/feed diagrams, speaker cues and jump selector. Checked 16-slide selection, mobile 375px no overflow, image references, JS syntax and no browser errors | PR 5 updated for review
+RELEASED · Codex@Center · detailed photo presentation
+
+NOW: Codex@Center · manual timeline presentation
+2026-12-06 17:10 | Codex@Center | manual timeline presentation | Indexed all 46 exported files from FTC Time line manual pick (45 videos, one photo; album UI says 47). Reviewed first/middle/late samples and extracted 16 face-free screen grabs. Expanded presentation 16 to 26 slides with dated historical evidence and current Dec 5 CR1 v6 METAL diagrams; corrected older CAD labels. Private index and originals remain outside public repo | completed local review
+2026-12-06 17:10 | Codex@Center | manual timeline presentation | Verified 26 picker entries, no duplicate IDs or missing asset paths, JS syntax, zero console errors, 375 px no horizontal overflow on every slide, final next-button boundary; all new WebP dimensions <=1400 px and files <250 KB. Saved script copies match prior metal revision; unsaved browser edits not imported | push draft PR 5
+RELEASED · Codex@Center · manual timeline presentation
