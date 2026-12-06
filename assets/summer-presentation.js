@@ -5,15 +5,18 @@
     var previous = document.getElementById('slide-previous');
     var next = document.getElementById('slide-next');
     var fullscreen = document.getElementById('present-fullscreen');
+    var picker = document.getElementById('slide-picker');
     var current = 0;
     function show(index) {
         current = Math.max(0, Math.min(index, slides.length - 1));
         slides.forEach(function (slide, i) { slide.hidden = i !== current; });
+        picker.value = String(current);
         previous.disabled = current === 0;
         next.disabled = current === slides.length - 1;
         document.getElementById('slide-count').textContent = (current + 1) + ' / ' + slides.length;
     }
     controls.hidden = false;
+    picker.addEventListener('change', function () { show(Number(picker.value)); });
     previous.addEventListener('click', function () { show(current - 1); });
     next.addEventListener('click', function () { show(current + 1); });
     document.addEventListener('keydown', function (event) {

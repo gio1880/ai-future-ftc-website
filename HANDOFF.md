@@ -36,3 +36,6 @@ NOW: Codex@Center · summer presentation section
 2026-12-06 | Codex@Center | summer presentation section | Verified nine slides, next/previous boundaries, 375 px layout, images and internal links; no console errors during slide navigation. Browser denied automated fullscreen; fallback shown. Source script located after pull | draft PR for review
 RELEASED · Codex@Center · summer presentation section
 2026-12-06 | Codex@Center | script summer revision | User requested real team pictures: presentation now opens with three real summer photographs, then continues through the six script topics (eight slides total); CAD retained for current designs | verify and update PR 5
+NOW: Codex@Center · detailed photo presentation
+2026-12-06 | Codex@Center | detailed photo presentation | Expanded eight slides to sixteen with six additional face-free team photos, timeline, ball-path/control/jam/feed diagrams, speaker cues and jump selector. Checked 16-slide selection, mobile 375px no overflow, image references, JS syntax and no browser errors | PR 5 updated for review
+RELEASED · Codex@Center · detailed photo presentation
