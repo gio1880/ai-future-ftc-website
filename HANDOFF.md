@@ -29,3 +29,9 @@ RELEASED
 RELEASED
 2026-11-24 09:15 · Claude@Main · competitive redesign + sponsors · Giovanny asked to merge: PR #4 merged (adb212e), Pages built, all 7 pages live (200), no console errors · -
 2026-11-24 · Claude@Main · social links · DECISION: Giovanny - all FTC social handles are AI Future FTC; Follow the build now links @aifutureftc on Instagram, TikTok, YouTube · -
+
+NOW: Codex@Center · summer presentation section
+2026-12-06 | Codex@Center | summer presentation section | Added draft homepage gallery and three-slide presentation using physically cropped robot-only summer captures; script still requested | validate preview before publishing
+2026-12-06 | Codex@Center | summer presentation section | Pulled command-center and located Claude@Main December 5 interview-prep.md; expanded to six script companion slides plus three summer photo slides, keeping unconfirmed numbers out | check final nine-slide preview
+2026-12-06 | Codex@Center | summer presentation section | Verified nine slides, next/previous boundaries, 375 px layout, images and internal links; no console errors during slide navigation. Browser denied automated fullscreen; fallback shown. Source script located after pull | draft PR for review
+RELEASED · Codex@Center · summer presentation section
