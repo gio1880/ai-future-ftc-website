@@ -231,3 +231,4 @@ footer a{ color:var(--ink); }
 .deck-visual:has(>.deck-figure:nth-child(2)) .deck-figure img{height:400px}
 @media(max-width:650px){.deck-visual:has(>.deck-figure:nth-child(2)) .deck-figure img{height:250px}}
 @media print{.deck-visual:has(>.deck-figure:nth-child(2)) .deck-figure img{height:300px}}
+.deck-photo-strip.deck-frame-sequence .deck-figure img{height:clamp(210px,28vw,360px);object-fit:contain;background:#0a1424}
