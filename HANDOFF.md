@@ -56,3 +56,4 @@ NOW: Codex@Main - same-clip photo sequences
 2026-12-07 | Codex@Main | same-clip photo sequences | Retrieved the private album, reviewed three frame candidates from each of 16 indexed videos, and selected 12 face-free stills for four sequential build and test stories. Checked image files, figure counts, alt text, captions and slide picker. | Update draft PR 6
 RELEASED - Codex@Main - same-clip photo sequences
 2026-12-07 | Codex@Main | judges script read-through | Applied Giovanny's edits to introduction, strategy, fasteners, prototyping limits and the first drivetrain line. Later sections remain open for the next part of the read-through. | Draft PR 6
+2026-12-07 | Codex@Main | judges script read-through | Condensed the full read-through into a five-minute three-speaker draft with mechanism controls and outreach. | Draft PR 6
