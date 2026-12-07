@@ -49,3 +49,6 @@ RELEASED · Codex@Center · manual timeline presentation
 NOW: Codex@Center · publish editable script
 2026-12-06 18:00 | Codex@Center | publish editable script | Giovanny requested push everything. Added latest saved metal-version HTML as script.html with browser editing/save/download controls, linked from home and presentation, added sitemap entry. Clarified edits are local, removed local-machine timing command from public copy. JS syntax and diff checks pass; browser preview unavailable because Chrome debugger detached | push main and verify Pages
 RELEASED · Codex@Center · publish editable script
+NOW: Codex@Main · presentation photo stories
+2026-12-06 | Codex@Main | presentation photo stories | Rewrote slide captions around visible actions and added three-frame stories for fabrication, drivetrain, and ball handling. Verified all 36 image placements and 26 jump options against the local deck. Original timeline clips unavailable on Main, so same-clip sequences remain open. | Draft PR
+RELEASED - Codex@Main - presentation photo stories
