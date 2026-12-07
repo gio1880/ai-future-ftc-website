@@ -52,3 +52,6 @@ RELEASED · Codex@Center · publish editable script
 NOW: Codex@Main · presentation photo stories
 2026-12-06 | Codex@Main | presentation photo stories | Rewrote slide captions around visible actions and added three-frame stories for fabrication, drivetrain, and ball handling. Verified all 36 image placements and 26 jump options against the local deck. Original timeline clips unavailable on Main, so same-clip sequences remain open. | Draft PR
 RELEASED - Codex@Main - presentation photo stories
+NOW: Codex@Main - same-clip photo sequences
+2026-12-07 | Codex@Main | same-clip photo sequences | Retrieved the private album, reviewed three frame candidates from each of 16 indexed videos, and selected 12 face-free stills for four sequential build and test stories. Checked image files, figure counts, alt text, captions and slide picker. | Update draft PR 6
+RELEASED - Codex@Main - same-clip photo sequences
