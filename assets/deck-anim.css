@@ -43,3 +43,6 @@
 .summer-slide .beat .beat-photos.one .deck-figure img{object-fit:contain;background:#070b14}
 .summer-slide .beat .beat-photos.one:only-child .deck-figure img{height:440px}
 @media(max-width:650px){.summer-slide .beat .beat-photos.one:only-child .deck-figure img{height:300px}}
+.summer-slide .beat .deck-figure video{display:block;width:100%;height:200px;object-fit:cover;border-radius:12px;background:#070b14}
+@media(max-width:650px){.summer-slide .beat .deck-figure video{height:170px}}
+@media print{.summer-slide .beat .deck-figure video{height:160px}}

@@ -40,6 +40,11 @@
     function show(index) {
         current = Math.max(0, Math.min(index, slides.length - 1));
         slides.forEach(function (slide, i) { slide.hidden = i !== current; });
+        slides.forEach(function (slide, i) {
+            slide.querySelectorAll('video').forEach(function (v) {
+                if (i === current && !reduce) { v.play().catch(function () {}); } else { v.pause(); }
+            });
+        });
         play(slides[current]);
         picker.value = String(current);
         previous.disabled = current === 0;
