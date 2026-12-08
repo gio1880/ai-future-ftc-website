@@ -49,3 +49,5 @@ RELEASED · Codex@Center · manual timeline presentation
 NOW: Codex@Center · publish editable script
 2026-12-06 18:00 | Codex@Center | publish editable script | Giovanny requested push everything. Added latest saved metal-version HTML as script.html with browser editing/save/download controls, linked from home and presentation, added sitemap entry. Clarified edits are local, removed local-machine timing command from public copy. JS syntax and diff checks pass; browser preview unavailable because Chrome debugger detached | push main and verify Pages
 RELEASED · Codex@Center · publish editable script
+DECISION: 2026-12-08 | Codex@Main | judges script | Giovanny approved the six-minute draft as the main script.
+2026-12-08 | Codex@Main | judges script | Published the six-minute script from draft PR 6 by itself. Presentation photo changes remain on the draft branch. | Verify Pages
