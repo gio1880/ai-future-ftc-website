@@ -51,3 +51,8 @@ NOW: Codex@Center · publish editable script
 RELEASED · Codex@Center · publish editable script
 DECISION: 2026-12-08 | Codex@Main | judges script | Giovanny approved the six-minute draft as the main script.
 2026-12-08 | Codex@Main | judges script | Published the six-minute script from draft PR 6 by itself. Presentation photo changes remain on the draft branch. | Verify Pages
+
+NOW: Claude@Main · presentation new photos
+DECISION: 2026-12-08 | Claude@Main | presentation photos | Giovanny said student faces CAN be shown on the judges' presentation slides (presentation.html). The no-faces rule still applies to the other site pages unless he says otherwise.
+2026-12-08 | Claude@Main | presentation new photos | Swapped in 12 photos from Drive "FTC Picture upload" (Sep 26, Oct 4, Dec 7 builds) on slides 1, 2, 10, 11, 12, 19, 21, 25, 26 as img/presentation/{september,october,december}-*.webp (<=1400 px, <250 KB). Slide 2 now shows the December robot photo instead of the concept schematic. Checked all 35 images load locally, 26 slides | Branch claude/ftc-presentation-new-photos, draft PR; Giovanny merges. Overlaps PR 6 (Codex) only on slide 4/5/7/13 sequences, which I did not touch.
+RELEASED · Claude@Main · presentation new photos
