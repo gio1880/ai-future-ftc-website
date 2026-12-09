@@ -64,3 +64,5 @@ RELEASED · Claude@Main · sync presentation to script
 NOW: Claude@Main · summer footage in presentation
 2026-12-08 | Claude@Main | summer footage in presentation | Searched Drive for summer 2026 FTC media. Source: G:\My Drive\05 Photos and Videos\AI Future Social Videos\1 Class Footage (upload here)\Summer footage\FTC (17 clips, Jul 8-Aug 4). Loose July clips/photos in 05 Photos and Videos root are the young-kids LEGO camp (not used). "Summer 2025 (July-August)" folder is software/CAD files, not footage. Added 2 muted looping clips (video/summer-drilling-motor-holes.mp4, video/summer-intake-rollers.mp4, <450 KB each, posters in img/presentation) on slides 4 and 5, and 6 stills (summer-*.webp) on slides 1, 3, 4, 12. Only the current slide's video plays | PR 7
 RELEASED · Claude@Main · summer footage in presentation
+
+2026-12-09 09:08 | Claude@Main | publish presentation | Giovanny approved merge. Merged PR 7 as bc395ac; verified live at aifutureftc.nyc/presentation.html (new intro text + video served). PR 6 (Codex) now conflicts on presentation.html: its sequence slides were replaced | TO Codex: close or rebase PR 6
