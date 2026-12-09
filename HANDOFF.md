@@ -66,3 +66,4 @@ NOW: Claude@Main · summer footage in presentation
 RELEASED · Claude@Main · summer footage in presentation
 
 2026-12-09 09:08 | Claude@Main | publish presentation | Giovanny approved merge. Merged PR 7 as bc395ac; verified live at aifutureftc.nyc/presentation.html (new intro text + video served). PR 6 (Codex) now conflicts on presentation.html: its sequence slides were replaced | TO Codex: close or rebase PR 6
+2026-12-09 17:09 | Claude@Main | presentation.html synced to the 5-speaker judges' script (slide 3 = Aaron, transfer slide = Ethan, Ariel learning/pricing/tracking lines, talking points updated).
