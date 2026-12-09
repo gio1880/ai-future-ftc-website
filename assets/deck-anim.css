@@ -1,0 +1,48 @@
+/* Animated beats for presentation.html (one slide per script paragraph).
+   Default state = final picture (print, no JS, reduced motion). Animations run only while the slide has .play. */
+.beat{display:grid;gap:12px;min-width:0}
+.beat-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:10px}
+.summer-slide .beat .deck-figure img{height:200px;object-fit:cover}
+.summer-slide .beat .beat-photos.one .deck-figure img{height:230px}
+.beat-anim{display:block;width:100%;height:auto;background:#0a1424;border-radius:12px;cursor:pointer}
+.beat-anim text{fill:#eef2f8;font:600 17px Inter,Arial,sans-serif}
+.beat-anim .sm{font-size:14px;font-weight:400;fill:#b8c4d6}
+.beat-anim .big{font-size:22px;font-weight:800}
+.beat-anim .warn{fill:#ff8a7a}.beat-anim .ok{fill:#7ce0bd}.beat-anim .hl{fill:#fece00}
+.beat-hint{font-size:12px;color:var(--muted);margin:-6px 0 0;text-align:right}
+.beat-steps{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.beat-steps li{background:#0a1424;border:1px solid #23395a;border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.35}
+.beat-steps li b{color:#fece00}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid #4ea3ff;background:#142844;border-radius:999px;padding:8px 12px;font-size:14px}
+.say{border-left:3px solid #fece00;padding-left:12px;font-weight:700}
+.a{transform-box:fill-box;transform-origin:center}
+@keyframes bfade{from{opacity:0}to{opacity:1}}
+@keyframes bpop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes bdraw{from{stroke-dashoffset:var(--len,900)}to{stroke-dashoffset:0}}
+@keyframes bgrow{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes bdim{from{opacity:1}to{opacity:.15}}
+@keyframes bspin{to{transform:rotate(360deg)}}
+@keyframes bchain{to{stroke-dashoffset:-28}}
+@keyframes bpulse{0%,100%{opacity:1}50%{opacity:.3}}
+.draw{stroke-dasharray:var(--len,900)}
+.dimmed{opacity:.15}
+.play .fade{animation:bfade .6s ease both;animation-delay:var(--d,0s)}
+.play .pop{animation:bpop .5s cubic-bezier(.2,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.play .draw{animation:bdraw var(--t,1.6s) ease-in-out both;animation-delay:var(--d,0s)}
+.play .grow{animation:bgrow .9s ease both;animation-delay:var(--d,0s)}
+.play .dimmed{animation:bdim .8s ease both;animation-delay:var(--d,0s)}
+.spin{animation:bspin 2.4s linear infinite}
+.spin.rev{animation-direction:reverse}
+.chain{animation:bchain .5s linear infinite}
+.pulse{animation:bpulse 1.3s ease-in-out infinite}
+@media(max-width:650px){.summer-slide .beat .deck-figure img,.summer-slide .beat .beat-photos.one .deck-figure img{height:170px}.beat-anim text{font-size:19px}.beat-anim .sm{font-size:16px}}
+@media print{.beat-hint{display:none}.summer-slide .beat .deck-figure img{height:160px}}
+@media(prefers-reduced-motion:reduce){.play .fade,.play .pop,.play .draw,.play .grow,.play .dimmed,.spin,.chain,.pulse{animation:none!important}}
+.summer-slide .beat .deck-figure img[src*="img/robot/"]{object-fit:contain;background:#fff}
+.summer-slide .beat .beat-photos.one .deck-figure img{object-fit:contain;background:#070b14}
+.summer-slide .beat .beat-photos.one:only-child .deck-figure img{height:440px}
+@media(max-width:650px){.summer-slide .beat .beat-photos.one:only-child .deck-figure img{height:300px}}
+.summer-slide .beat .deck-figure video{display:block;width:100%;height:200px;object-fit:cover;border-radius:12px;background:#070b14}
+@media(max-width:650px){.summer-slide .beat .deck-figure video{height:170px}}
+@media print{.summer-slide .beat .deck-figure video{height:160px}}

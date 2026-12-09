@@ -51,3 +51,16 @@ NOW: Codex@Center · publish editable script
 RELEASED · Codex@Center · publish editable script
 DECISION: 2026-12-08 | Codex@Main | judges script | Giovanny approved the six-minute draft as the main script.
 2026-12-08 | Codex@Main | judges script | Published the six-minute script from draft PR 6 by itself. Presentation photo changes remain on the draft branch. | Verify Pages
+
+NOW: Claude@Main · presentation new photos
+DECISION: 2026-12-08 | Claude@Main | presentation photos | Giovanny said student faces CAN be shown on the judges' presentation slides (presentation.html). The no-faces rule still applies to the other site pages unless he says otherwise.
+2026-12-08 | Claude@Main | presentation new photos | Swapped in 12 photos from Drive "FTC Picture upload" (Sep 26, Oct 4, Dec 7 builds) on slides 1, 2, 10, 11, 12, 19, 21, 25, 26 as img/presentation/{september,october,december}-*.webp (<=1400 px, <250 KB). Slide 2 now shows the December robot photo instead of the concept schematic. Checked all 35 images load locally, 26 slides | Branch claude/ftc-presentation-new-photos, draft PR; Giovanny merges. Overlaps PR 6 (Codex) only on slide 4/5/7/13 sequences, which I did not touch.
+RELEASED · Claude@Main · presentation new photos
+
+NOW: Claude@Main · sync presentation to script
+2026-12-08 | Claude@Main | sync presentation to script | Rebuilt presentation.html from 26 slides to 12: one slide per paragraph of the six-minute script.html (Julisa 3, Ethan 2, Anthony 4, Ariel 2, + 1 backup photo slide). Each slide has a "Talking points" cue and an animated SVG diagram (timeline, two-shooter→pollen, 15 in footprint + #8-32 bolts, chain/sprockets, intake ball path, transfer speed dip/jam, overhand vs underhand bounce-out, 55° ramp + PID recovery, field/turret/odometry, sponsor chips). New assets/deck-anim.css; play/replay + moving balls in assets/summer-presentation.js (respects reduced motion). No new facts beyond script.html. Checked desktop + 375 px, no console errors | On PR 7. Old evidence slides/images left in img/ unused. script.html still says Speaker 1/2/3.
+RELEASED · Claude@Main · sync presentation to script
+
+NOW: Claude@Main · summer footage in presentation
+2026-12-08 | Claude@Main | summer footage in presentation | Searched Drive for summer 2026 FTC media. Source: G:\My Drive\05 Photos and Videos\AI Future Social Videos\1 Class Footage (upload here)\Summer footage\FTC (17 clips, Jul 8-Aug 4). Loose July clips/photos in 05 Photos and Videos root are the young-kids LEGO camp (not used). "Summer 2025 (July-August)" folder is software/CAD files, not footage. Added 2 muted looping clips (video/summer-drilling-motor-holes.mp4, video/summer-intake-rollers.mp4, <450 KB each, posters in img/presentation) on slides 4 and 5, and 6 stills (summer-*.webp) on slides 1, 3, 4, 12. Only the current slide's video plays | PR 7
+RELEASED · Claude@Main · summer footage in presentation
