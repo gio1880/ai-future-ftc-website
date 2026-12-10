@@ -69,3 +69,4 @@ RELEASED · Claude@Main · summer footage in presentation
 2026-12-09 17:09 | Claude@Main | presentation.html synced to the 5-speaker judges' script (slide 3 = Aaron, transfer slide = Ethan, Ariel learning/pricing/tracking lines, talking points updated).
 2026-12-10 09:59 | Claude@Main | presentation.html synced to the 5-minute judges' script (Dec 10): specs to Q&A, drivetrain slide moved to backup, jam-detection slide, Ariel slide with outreach numbers, Columbia, Glitch Prints (all [CONFIRM] in talking points).
 2026-12-10 10:09 | Claude@Main | presentation.html: Columbia line + chip removed from Ariel's slide (Giovanny: that call was AI Future 1's FLL call).
+2026-12-10 10:54 | Claude@Main | presentation.html synced to the 6-minute practice script: drivetrain slide back as Ethan 1/3, transfer + jam + gap fix, angle testing, camera side choice, sponsors; no handoff cues.
